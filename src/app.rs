@@ -76,6 +76,16 @@ pub fn HomePage() -> impl IntoView {
             description: "Project to add an interface of communication to chinese MDBUS RTU Relay Boards",
             url: "https://github.com/HenriqueDomiciano/relay_board_rs_485",
         },
+        Project {
+            name: "Naboo",
+            description: "Naboo is an SCPI gpio controller firmware for millisecond deterministic execution for STM32L and RP2040",
+            url: "https://github.com/HenriqueDomiciano/naboo",
+        },
+        Project {
+            name: "Naboo-py",
+            description: "Is an python mdoule for the nabbo implementation",
+            url: "https://github.com/HenriqueDomiciano/naboo-py",
+        },
     ];
 
     view! {
